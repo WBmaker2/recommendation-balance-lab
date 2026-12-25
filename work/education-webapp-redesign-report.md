@@ -81,10 +81,10 @@ MCP Playwright 로컬 브라우저에서 직접 수행했습니다. 모든 흐�
 
 - 프로젝트 규칙 확인: `AGENTS.md`와 `EDUCATION_DESIGN.md`는 저장소에 없으며, `design-system/MASTER.md`는 기존 리디자인 기준으로 존재합니다.
 - 기존 계획 확인: `work/education-webapp-redesign-plan.md`의 Task 0–7과 Definition of Done이 완료 상태이며, 현재 작업 트리는 해당 구현·문서 변경을 보존하고 있습니다.
-- `$impeccable`: available — `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md`를 2026-08-30에 읽었습니다. 이번 재요청에서는 이미 완료된 구현을 중복 수정하지 않아 별도 실행하지 않았습니다.
-- `$ui-ux-pro-max`: 초기 게이트에서는 unavailable로 판정했으나, 사용자가 보완된 `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 제공한 뒤 현재 재실행에서 available로 확인했습니다. 현재 실행 기록은 아래 보완 스킬 섹션에 남깁니다.
-- `$redesign-existing-projects`: available — `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`를 2026-08-30에 읽었습니다. 누락된 디자인 시스템 역할을 대신해 구현하지 않았습니다.
-- `$imagegen`: available — `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`를 2026-08-30에 읽었습니다. 자산 감사 결과 새 일반 이미지가 필요하지 않아 생성하지 않았습니다.
+- `$impeccable`: available — `~/.agents/skills/impeccable/SKILL.md`를 2026-08-30에 읽었습니다. 이번 재요청에서는 이미 완료된 구현을 중복 수정하지 않아 별도 실행하지 않았습니다.
+- `$ui-ux-pro-max`: 초기 게이트에서는 unavailable로 판정했으나, 사용자가 보완된 `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 제공한 뒤 현재 재실행에서 available로 확인했습니다. 현재 실행 기록은 아래 보완 스킬 섹션에 남깁니다.
+- `$redesign-existing-projects`: available — `~/.agents/skills/redesign-existing-projects/SKILL.md`를 2026-08-30에 읽었습니다. 누락된 디자인 시스템 역할을 대신해 구현하지 않았습니다.
+- `$imagegen`: available — `~/.codex/skills/imagegen/SKILL.md`를 2026-08-30에 읽었습니다. 자산 감사 결과 새 일반 이미지가 필요하지 않아 생성하지 않았습니다.
 
 초기 게이트 시점에는 필수 하위 역할 누락으로 추가 수정을 보류했으며, 정확한 `$ui-ux-pro-max` Skill 제공 후 아래의 보완된 계획·구현·검증을 진행했습니다.
 
@@ -92,8 +92,8 @@ MCP Playwright 로컬 브라우저에서 직접 수행했습니다. 모든 흐�
 
 ### 실행한 역할과 설계 근거
 
-- `$education-webapp-redesign`: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md`와 `references/asset-safety.md`를 전체 확인했습니다.
-- `$ui-ux-pro-max`: `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 전체 확인하고 `search.py`로 교육용 알고리즘 리터러시 대시보드, 아동 친화 모바일 흐름, React 포커스 보존, 키보드·dialog·reduced-motion, 한국어 가독성, 라이트 접근성 검색을 실행했습니다. 디자인 시스템 결과는 [`design-system/recommendation-balance-lab/MASTER.md`](../design-system/recommendation-balance-lab/MASTER.md)에 저장하고, 프로젝트 예외는 [`pages/learning-flow.md`](../design-system/recommendation-balance-lab/pages/learning-flow.md)에 기록했습니다.
+- `$education-webapp-redesign`: `~/.codex/skills/education-webapp-redesign/SKILL.md`와 `references/asset-safety.md`를 전체 확인했습니다.
+- `$ui-ux-pro-max`: `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 전체 확인하고 `search.py`로 교육용 알고리즘 리터러시 대시보드, 아동 친화 모바일 흐름, React 포커스 보존, 키보드·dialog·reduced-motion, 한국어 가독성, 라이트 접근성 검색을 실행했습니다. 디자인 시스템 결과는 [`design-system/recommendation-balance-lab/MASTER.md`](../design-system/recommendation-balance-lab/MASTER.md)에 저장하고, 프로젝트 예외는 [`pages/learning-flow.md`](../design-system/recommendation-balance-lab/pages/learning-flow.md)에 기록했습니다.
 - `$impeccable`: `context.mjs --target src/App.tsx`로 기존 화면을 이어서 다듬는 범위와 로컬 시스템 폰트·기존 자산 권위를 확인했으며, UI 수정 뒤 `detect.mjs --json`을 한 번 실행한 결과는 `[]`입니다.
 - `$redesign-existing-projects`: 기존 React/Vite 표면의 안전한 점진 리디자인과 의미·상태 보존 원칙을 적용했습니다.
 - `$imagegen`: 자산 감사에서 `public/favicon.svg` 외 학습용 이미지가 필요하지 않아 호출하지 않았습니다. 새 이미지·외부 폰트·네트워크 의존성은 추가하지 않았습니다.

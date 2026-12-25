@@ -114,7 +114,7 @@
 
 ## 2026-08-30 보완 스킬 재실행 판정
 
-정확한 `$ui-ux-pro-max` Skill이 제공된 뒤 `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 전체 읽고 로컬 검색을 실행했습니다. 검색 결과는 교육용 Minimalism/Swiss 구조, teal·amber 보조 색, 모바일 우선 흐름, subtle motion, 명확한 focus 계약이었으며, 원격 Fira/Google Fonts 제안은 한국어·정적·local-only 안전 경계 때문에 채택하지 않았습니다. 결과는 `design-system/recommendation-balance-lab/MASTER.md`와 `pages/learning-flow.md`에 보존했습니다.
+정확한 `$ui-ux-pro-max` Skill이 제공된 뒤 `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 전체 읽고 로컬 검색을 실행했습니다. 검색 결과는 교육용 Minimalism/Swiss 구조, teal·amber 보조 색, 모바일 우선 흐름, subtle motion, 명확한 focus 계약이었으며, 원격 Fira/Google Fonts 제안은 한국어·정적·local-only 안전 경계 때문에 채택하지 않았습니다. 결과는 `design-system/recommendation-balance-lab/MASTER.md`와 `pages/learning-flow.md`에 보존했습니다.
 
 보완 범위는 다음 세 계약으로 한정했습니다.
 

@@ -400,23 +400,23 @@ Before implementation, the repository is clean and the domain layer is explicitl
 
 ### Required skill record
 
-- `$education-webapp-redesign`: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` 및 `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`를 2026-08-30에 읽었습니다.
-- `$impeccable`: available, `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md`를 2026-08-30에 읽고 `context.mjs --target src/App.tsx`를 실행했습니다. 기존 시각 구현이 있으므로 컨텍스트 지시의 기존 프로젝트 경로를 따릅니다.
-- `$ui-ux-pro-max`: available, `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 2026-08-30에 읽고 아래 로컬 검색을 실행했습니다.
-- `$redesign-existing-projects`: available, `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`를 2026-08-30에 읽었습니다.
-- `$imagegen`: available, `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`를 2026-08-30에 읽었습니다. 자산 감사에서 일반 교육 일러스트가 필요하지 않아 실행하지 않습니다.
+- `$education-webapp-redesign`: `~/.codex/skills/education-webapp-redesign/SKILL.md` 및 `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`를 2026-08-30에 읽었습니다.
+- `$impeccable`: available, `~/.agents/skills/impeccable/SKILL.md`를 2026-08-30에 읽고 `context.mjs --target src/App.tsx`를 실행했습니다. 기존 시각 구현이 있으므로 컨텍스트 지시의 기존 프로젝트 경로를 따릅니다.
+- `$ui-ux-pro-max`: available, `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 2026-08-30에 읽고 아래 로컬 검색을 실행했습니다.
+- `$redesign-existing-projects`: available, `~/.agents/skills/redesign-existing-projects/SKILL.md`를 2026-08-30에 읽었습니다.
+- `$imagegen`: available, `~/.codex/skills/imagegen/SKILL.md`를 2026-08-30에 읽었습니다. 자산 감사에서 일반 교육 일러스트가 필요하지 않아 실행하지 않습니다.
 
 ### Verified design intelligence
 
 The following commands were run from the repository root on 2026-08-30 with Python 3.14.7:
 
 ```sh
-python3 /Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/scripts/search.py "elementary education algorithm literacy dashboard" --design-system -f markdown --persist -p "Recommendation Balance Lab" --output-dir "/Volumes/ External Drive 256G/Dev2/codex/recommendation-balance-lab" --variance 4 --motion 3 --density 5
-python3 /Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/scripts/search.py "child-friendly learning flow mobile primary action" --domain ux -n 8
-python3 /Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/scripts/search.py "React semantic stages focus preservation" --stack react -n 8
-python3 /Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/scripts/search.py "keyboard focus dialog reduced motion" --domain ux -n 8
-python3 /Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/scripts/search.py "elementary education readable sans" --domain typography -n 6
-python3 /Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/scripts/search.py "education learning light accessible" --domain color -n 6
+python3 ~/.agents/skills/ui-ux-pro-max/scripts/search.py "elementary education algorithm literacy dashboard" --design-system -f markdown --persist -p "Recommendation Balance Lab" --output-dir "/Volumes/ External Drive 256G/Dev2/codex/recommendation-balance-lab" --variance 4 --motion 3 --density 5
+python3 ~/.agents/skills/ui-ux-pro-max/scripts/search.py "child-friendly learning flow mobile primary action" --domain ux -n 8
+python3 ~/.agents/skills/ui-ux-pro-max/scripts/search.py "React semantic stages focus preservation" --stack react -n 8
+python3 ~/.agents/skills/ui-ux-pro-max/scripts/search.py "keyboard focus dialog reduced motion" --domain ux -n 8
+python3 ~/.agents/skills/ui-ux-pro-max/scripts/search.py "elementary education readable sans" --domain typography -n 6
+python3 ~/.agents/skills/ui-ux-pro-max/scripts/search.py "education learning light accessible" --domain color -n 6
 ```
 
 The verified direction is balanced Minimalism/Swiss structure, subtle motion, mobile-first responsive layout, and teal/amber education accents. The generated recommendation suggested Fira Code/Fira Sans and remote Google Fonts; this project rejects that part because the app is Korean, static, privacy-local, and must not add external font/API requests. The existing system font stack, blue action token, teal evidence token, amber focus token, and light mode remain the explicit project-specific override.
@@ -509,7 +509,7 @@ The verified direction is balanced Minimalism/Swiss structure, subtle motion, mo
 
 **TDD/verification**
 
-- [x] `node /Users/kimhongnyeon/.agents/skills/impeccable/scripts/detect.mjs --json src/App.tsx src/components src/features src/styles tests/e2e` runs once after UI edits; each finding is verified in context and mechanical issues are fixed in the same bounded pass. Result: `[]`.
+- [x] `node ~/.agents/skills/impeccable/scripts/detect.mjs --json src/App.tsx src/components src/features src/styles tests/e2e` runs once after UI edits; each finding is verified in context and mechanical issues are fixed in the same bounded pass. Result: `[]`.
 - [x] `npm run lint` (exit 0, zero warnings)
 - [x] `npm run typecheck` (exit 0)
 - [x] `npm run test:run` (37 files, 164 tests pass)
